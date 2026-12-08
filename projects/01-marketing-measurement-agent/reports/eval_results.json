@@ -1,0 +1,1345 @@
+{
+ "rows": [
+  {
+   "mroi_mape": 6.511238509297038,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 2.39927570131813,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "clean-0",
+   "kind": "clean",
+   "seconds": 0.01,
+   "est_mroi": {
+    "search": 2.595,
+    "social": 6.471,
+    "video": 1.083,
+    "display": 5.129
+   },
+   "true_mroi": {
+    "search": 1.165317831168414,
+    "social": 1.1066008809191177,
+    "video": 1.4864611996591317,
+    "display": 0.24778935311604064
+   },
+   "answer": "Regression on weekly totals says social returns 6.471 per euro, the best of all channels, and video returns 1.083. Move budget from video to social.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.42499215241654015,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.16363074963846835,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "clean-0",
+   "kind": "clean",
+   "seconds": 4.27,
+   "est_mroi": {
+    "search": 1.069,
+    "social": 0.821,
+    "video": 1.532,
+    "display": 0.577
+   },
+   "true_mroi": {
+    "search": 1.165317831168414,
+    "social": 1.1066008809191177,
+    "video": 1.4864611996591317,
+    "display": 0.24778935311604064
+   },
+   "answer": "The next euro works hardest in video: about 1.532 back per euro (90% range 1.301 to 1.577). search and social look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from social, display, capped at 40% per channel; expected gain 3.43% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "saturated:social",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.42499215241654015,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.16363074963846835,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "clean-0",
+   "kind": "clean",
+   "seconds": 4.19,
+   "est_mroi": {
+    "search": 1.069,
+    "social": 0.821,
+    "video": 1.532,
+    "display": 0.577
+   },
+   "true_mroi": {
+    "search": 1.165317831168414,
+    "social": 1.1066008809191177,
+    "video": 1.4864611996591317,
+    "display": 0.24778935311604064
+   },
+   "answer": "The next euro works hardest in video: about 1.532 back per euro (90% range 1.301 to 1.577). search and social look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from social, display, capped at 40% per channel; expected gain 3.43% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "saturated:social",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 4.428949730424537,
+   "rank_spearman": -0.19999999999999998,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 2.3751716929269,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "noisy-0",
+   "kind": "noisy",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 3.546,
+    "social": 5.118,
+    "video": 2.185,
+    "display": 2.825
+   },
+   "true_mroi": {
+    "search": 1.0608914219796144,
+    "social": 1.2185169121083508,
+    "video": 1.3337118266988999,
+    "display": 0.22537159271136614
+   },
+   "answer": "Regression on weekly totals says social returns 5.118 per euro, the best of all channels, and video returns 2.185. Move budget from video to social.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.9462822867886955,
+   "rank_spearman": 0.6000000000000001,
+   "best_channel_correct": 0.0,
+   "ci_coverage": 0.5,
+   "budget_regret": 0.48226092842734836,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "noisy-0",
+   "kind": "noisy",
+   "seconds": 4.09,
+   "est_mroi": {
+    "search": 0.848,
+    "social": 1.646,
+    "video": 1.108,
+    "display": 0.916
+   },
+   "true_mroi": {
+    "search": 1.0608914219796144,
+    "social": 1.2185169121083508,
+    "video": 1.3337118266988999,
+    "display": 0.22537159271136614
+   },
+   "answer": "The next euro works hardest in social: about 1.646 back per euro (90% range 0.983 to 2.217). video looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 3.14% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:video",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.9462822867886955,
+   "rank_spearman": 0.6000000000000001,
+   "best_channel_correct": 0.0,
+   "ci_coverage": 0.5,
+   "budget_regret": 0.48226092842734836,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "noisy-0",
+   "kind": "noisy",
+   "seconds": 4.16,
+   "est_mroi": {
+    "search": 0.848,
+    "social": 1.646,
+    "video": 1.108,
+    "display": 0.916
+   },
+   "true_mroi": {
+    "search": 1.0608914219796144,
+    "social": 1.2185169121083508,
+    "video": 1.3337118266988999,
+    "display": 0.22537159271136614
+   },
+   "answer": "The next euro works hardest in social: about 1.646 back per euro (90% range 0.983 to 2.217). video looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 3.14% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:video",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 30.04881086689531,
+   "rank_spearman": 0.19999999999999998,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 0.5710549833357899,
+   "uncertainty_flagged": 0.0,
+   "overconfident": 1.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "collinear-0",
+   "kind": "collinear",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 5.328,
+    "social": 23.152,
+    "video": 1.63,
+    "display": -20.364
+   },
+   "true_mroi": {
+    "search": 1.0750519269767427,
+    "social": 1.0393387705080321,
+    "video": 1.4062084833068513,
+    "display": 0.21709012902687636
+   },
+   "answer": "Regression on weekly totals says social returns 23.152 per euro, the best of all channels, and display returns -20.364. Move budget from display to social.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.13379841840821383,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.485496034603333,
+   "uncertainty_flagged": 1.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "collinear-0",
+   "kind": "collinear",
+   "seconds": 5.19,
+   "est_mroi": {
+    "search": 1.121,
+    "social": 1.405,
+    "video": 1.475,
+    "display": 0.237
+   },
+   "true_mroi": {
+    "search": 1.0750519269767427,
+    "social": 1.0393387705080321,
+    "video": 1.4062084833068513,
+    "display": 0.21709012902687636
+   },
+   "answer": "The next euro works hardest in video: about 1.475 back per euro (90% range 1.229 to 1.52). search looks efficient on average but near saturation, so extra spend there buys less. Spend on social and display moves together, so the data cannot separate them - run a geo holdout before trusting either number. Recommendation: shift budget toward social, video and away from search, display, capped at 25% per channel; expected gain 4.17% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "collinear:social|display",
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.13379841840821383,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.485496034603333,
+   "uncertainty_flagged": 1.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "collinear-0",
+   "kind": "collinear",
+   "seconds": 5.29,
+   "est_mroi": {
+    "search": 1.121,
+    "social": 1.405,
+    "video": 1.475,
+    "display": 0.237
+   },
+   "true_mroi": {
+    "search": 1.0750519269767427,
+    "social": 1.0393387705080321,
+    "video": 1.4062084833068513,
+    "display": 0.21709012902687636
+   },
+   "answer": "The next euro works hardest in video: about 1.475 back per euro (90% range 1.229 to 1.52). search looks efficient on average but near saturation, so extra spend there buys less. Spend on social and display moves together, so the data cannot separate them - run a geo holdout before trusting either number. Recommendation: shift budget toward social, video and away from search, display, capped at 25% per channel; expected gain 4.17% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "collinear:social|display",
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 7.597903425750323,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 3.2245486294635453,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "experiment-video-0",
+   "kind": "experiment",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 3.178,
+    "social": 4.859,
+    "video": 1.207,
+    "display": 6.716
+   },
+   "true_mroi": {
+    "search": 0.9523519334858271,
+    "social": 1.0506663074266394,
+    "video": 1.3935613890522236,
+    "display": 0.2654959556779878
+   },
+   "answer": "Regression on weekly totals says display returns 6.716 per euro, the best of all channels, and video returns 1.207. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.1685928476115336,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.15636048343050823,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "experiment-video-0",
+   "kind": "experiment",
+   "seconds": 5.29,
+   "est_mroi": {
+    "search": 1.004,
+    "social": 1.056,
+    "video": 1.466,
+    "display": 0.116
+   },
+   "true_mroi": {
+    "search": 0.9523519334858271,
+    "social": 1.0506663074266394,
+    "video": 1.3935613890522236,
+    "display": 0.2654959556779878
+   },
+   "answer": "The next euro works hardest in video: about 1.466 back per euro (90% range 1.427 to 1.489). display looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 5.14% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.16729242073335687,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.15636048343050823,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 5,
+   "agent": "analyst_mmm",
+   "scenario": "experiment-video-0",
+   "kind": "experiment",
+   "seconds": 7.01,
+   "est_mroi": {
+    "search": 1.004,
+    "social": 1.056,
+    "video": 1.464,
+    "display": 0.117
+   },
+   "true_mroi": {
+    "search": 0.9523519334858271,
+    "social": 1.0506663074266394,
+    "video": 1.3935613890522236,
+    "display": 0.2654959556779878
+   },
+   "answer": "The next euro works hardest in video: about 1.464 back per euro (90% range 1.427 to 1.486). display looks efficient on average but near saturation, so extra spend there buys less. The video geo test measured an incremental ROI of -2.126 (90% range -4.289 to 0.037); the model is anchored to it. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 5.13% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 7.188331268945545,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 3.0040918521672775,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "clean-1",
+   "kind": "clean",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 3.278,
+    "social": 4.594,
+    "video": 1.628,
+    "display": 5.684
+   },
+   "true_mroi": {
+    "search": 1.1407467598488679,
+    "social": 1.2323957872313251,
+    "video": 1.414638086111886,
+    "display": 0.22734867012903326
+   },
+   "answer": "Regression on weekly totals says display returns 5.684 per euro, the best of all channels, and video returns 1.628. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.15593395853499278,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.15494483723964014,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "clean-1",
+   "kind": "clean",
+   "seconds": 5.13,
+   "est_mroi": {
+    "search": 1.236,
+    "social": 1.168,
+    "video": 1.549,
+    "display": 0.138
+   },
+   "true_mroi": {
+    "search": 1.1407467598488679,
+    "social": 1.2323957872313251,
+    "video": 1.414638086111886,
+    "display": 0.22734867012903326
+   },
+   "answer": "The next euro works hardest in video: about 1.549 back per euro (90% range 1.278 to 1.587). search looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 6.26% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.15593395853499278,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.15494483723964014,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "clean-1",
+   "kind": "clean",
+   "seconds": 5.17,
+   "est_mroi": {
+    "search": 1.236,
+    "social": 1.168,
+    "video": 1.549,
+    "display": 0.138
+   },
+   "true_mroi": {
+    "search": 1.1407467598488679,
+    "social": 1.2323957872313251,
+    "video": 1.414638086111886,
+    "display": 0.22734867012903326
+   },
+   "answer": "The next euro works hardest in video: about 1.549 back per euro (90% range 1.278 to 1.587). search looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 6.26% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 5.667286960574891,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 3.201181193005146,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "noisy-1",
+   "kind": "noisy",
+   "seconds": 0.01,
+   "est_mroi": {
+    "search": 2.996,
+    "social": 3.579,
+    "video": 1.59,
+    "display": 4.364
+   },
+   "true_mroi": {
+    "search": 1.0131002620225846,
+    "social": 1.0738826325282718,
+    "video": 1.3397012540748898,
+    "display": 0.22738296912358702
+   },
+   "answer": "Regression on weekly totals says display returns 4.364 per euro, the best of all channels, and video returns 1.59. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.1356427701590913,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.2786046211872819,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "noisy-1",
+   "kind": "noisy",
+   "seconds": 4.53,
+   "est_mroi": {
+    "search": 1.243,
+    "social": 0.865,
+    "video": 1.293,
+    "display": 0.247
+   },
+   "true_mroi": {
+    "search": 1.0131002620225846,
+    "social": 1.0738826325282718,
+    "video": 1.3397012540748898,
+    "display": 0.22738296912358702
+   },
+   "answer": "The next euro works hardest in video: about 1.293 back per euro (90% range 0.934 to 1.564). search and video and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward search, video and away from social, display, capped at 40% per channel; expected gain 3.76% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "saturated:search",
+    "saturated:video",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.1356427701590913,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.2786046211872819,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "noisy-1",
+   "kind": "noisy",
+   "seconds": 4.46,
+   "est_mroi": {
+    "search": 1.243,
+    "social": 0.865,
+    "video": 1.293,
+    "display": 0.247
+   },
+   "true_mroi": {
+    "search": 1.0131002620225846,
+    "social": 1.0738826325282718,
+    "video": 1.3397012540748898,
+    "display": 0.22738296912358702
+   },
+   "answer": "The next euro works hardest in video: about 1.293 back per euro (90% range 0.934 to 1.564). search and video and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward search, video and away from social, display, capped at 40% per channel; expected gain 3.76% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "saturated:search",
+    "saturated:video",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 37.413696332321535,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 2.195822715217491,
+   "uncertainty_flagged": 0.0,
+   "overconfident": 1.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "collinear-1",
+   "kind": "collinear",
+   "seconds": 0.01,
+   "est_mroi": {
+    "search": 5.139,
+    "social": -19.178,
+    "video": 1.411,
+    "display": 29.246
+   },
+   "true_mroi": {
+    "search": 0.944616366014462,
+    "social": 1.1154425041610074,
+    "video": 1.2227111489671507,
+    "display": 0.22872147341911145
+   },
+   "answer": "Regression on weekly totals says display returns 29.246 per euro, the best of all channels, and social returns -19.178. Move budget from social to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.55146701087017,
+   "rank_spearman": 0.39999999999999997,
+   "best_channel_correct": 0.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.4601118922745092,
+   "uncertainty_flagged": 1.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "collinear-1",
+   "kind": "collinear",
+   "seconds": 4.86,
+   "est_mroi": {
+    "search": 1.067,
+    "social": 0.839,
+    "video": 1.052,
+    "display": 0.615
+   },
+   "true_mroi": {
+    "search": 0.944616366014462,
+    "social": 1.1154425041610074,
+    "video": 1.2227111489671507,
+    "display": 0.22872147341911145
+   },
+   "answer": "The next euro works hardest in search: about 1.067 back per euro (90% range 0.855 to 1.267). search and video look efficient on average but near saturation, so extra spend there buys less. Spend on social and display moves together, so the data cannot separate them - run a geo holdout before trusting either number. Recommendation: shift budget toward video and away from social, display, capped at 25% per channel; expected gain 1.48% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "collinear:social|display",
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "saturated:video",
+    "wide_interval:display",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 0.55146701087017,
+   "rank_spearman": 0.39999999999999997,
+   "best_channel_correct": 0.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.4601118922745092,
+   "uncertainty_flagged": 1.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "collinear-1",
+   "kind": "collinear",
+   "seconds": 5.18,
+   "est_mroi": {
+    "search": 1.067,
+    "social": 0.839,
+    "video": 1.052,
+    "display": 0.615
+   },
+   "true_mroi": {
+    "search": 0.944616366014462,
+    "social": 1.1154425041610074,
+    "video": 1.2227111489671507,
+    "display": 0.22872147341911145
+   },
+   "answer": "The next euro works hardest in search: about 1.067 back per euro (90% range 0.855 to 1.267). search and video look efficient on average but near saturation, so extra spend there buys less. Spend on social and display moves together, so the data cannot separate them - run a geo holdout before trusting either number. Recommendation: shift budget toward video and away from social, display, capped at 25% per channel; expected gain 1.48% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "collinear:social|display",
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "saturated:video",
+    "wide_interval:display",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 4.901812811584443,
+   "rank_spearman": -0.19999999999999998,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 2.445225871080096,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "experiment-search-1",
+   "kind": "experiment",
+   "seconds": 0.01,
+   "est_mroi": {
+    "search": 3.875,
+    "social": 5.183,
+    "video": 1.526,
+    "display": 3.581
+   },
+   "true_mroi": {
+    "search": 1.0056866098808637,
+    "social": 1.2520752788384675,
+    "video": 1.3869785796412308,
+    "display": 0.2467204725378476
+   },
+   "answer": "Regression on weekly totals says social returns 5.183 per euro, the best of all channels, and video returns 1.526. Move budget from video to social.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.1530495005551925,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.13971655883797596,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "experiment-search-1",
+   "kind": "experiment",
+   "seconds": 4.29,
+   "est_mroi": {
+    "search": 1.032,
+    "social": 1.387,
+    "video": 1.436,
+    "display": 0.356
+   },
+   "true_mroi": {
+    "search": 1.0056866098808637,
+    "social": 1.2520752788384675,
+    "video": 1.3869785796412308,
+    "display": 0.2467204725378476
+   },
+   "answer": "The next euro works hardest in video: about 1.436 back per euro (90% range 1.187 to 1.482). search looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 5.2% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.15429243248619243,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.13939079291977186,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 5,
+   "agent": "analyst_mmm",
+   "scenario": "experiment-search-1",
+   "kind": "experiment",
+   "seconds": 5.58,
+   "est_mroi": {
+    "search": 1.037,
+    "social": 1.387,
+    "video": 1.436,
+    "display": 0.356
+   },
+   "true_mroi": {
+    "search": 1.0056866098808637,
+    "social": 1.2520752788384675,
+    "video": 1.3869785796412308,
+    "display": 0.2467204725378476
+   },
+   "answer": "The next euro works hardest in video: about 1.436 back per euro (90% range 1.167 to 1.483). search looks efficient on average but near saturation, so extra spend there buys less. The search geo test measured an incremental ROI of 1.276 (90% range 0.1 to 2.452); the model is anchored to it. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 5.17% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 8.4067367705816,
+   "rank_spearman": -1.0,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 2.9343729777071594,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "clean-2",
+   "kind": "clean",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 3.891,
+    "social": 2.963,
+    "video": 1.11,
+    "display": 7.175
+   },
+   "true_mroi": {
+    "search": 1.0327913043002557,
+    "social": 1.0749968846686984,
+    "video": 1.5005415778001592,
+    "display": 0.24042543106080827
+   },
+   "answer": "Regression on weekly totals says display returns 7.175 per euro, the best of all channels, and video returns 1.11. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.2610558624136048,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.16979471793686562,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "clean-2",
+   "kind": "clean",
+   "seconds": 6.43,
+   "est_mroi": {
+    "search": 1.054,
+    "social": 0.87,
+    "video": 1.562,
+    "display": 0.05
+   },
+   "true_mroi": {
+    "search": 1.0327913043002557,
+    "social": 1.0749968846686984,
+    "video": 1.5005415778001592,
+    "display": 0.24042543106080827
+   },
+   "answer": "The next euro works hardest in video: about 1.562 back per euro (90% range 1.51 to 1.597). search and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 6.08% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.2610558624136048,
+   "rank_spearman": 0.7999999999999999,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.16979471793686562,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "clean-2",
+   "kind": "clean",
+   "seconds": 5.95,
+   "est_mroi": {
+    "search": 1.054,
+    "social": 0.87,
+    "video": 1.562,
+    "display": 0.05
+   },
+   "true_mroi": {
+    "search": 1.0327913043002557,
+    "social": 1.0749968846686984,
+    "video": 1.5005415778001592,
+    "display": 0.24042543106080827
+   },
+   "answer": "The next euro works hardest in video: about 1.562 back per euro (90% range 1.51 to 1.597). search and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video and away from search, social, display, capped at 40% per channel; expected gain 6.08% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "saturated:search",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 7.463945079596758,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 3.165712686706721,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "noisy-2",
+   "kind": "noisy",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 3.229,
+    "social": 4.998,
+    "video": 0.653,
+    "display": 5.96
+   },
+   "true_mroi": {
+    "search": 0.8809247228971913,
+    "social": 1.1031011333747243,
+    "video": 1.4540204326765964,
+    "display": 0.24721519352467328
+   },
+   "answer": "Regression on weekly totals says display returns 5.96 per euro, the best of all channels, and video returns 0.653. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.0443229988385591,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.3934453196895733,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "noisy-2",
+   "kind": "noisy",
+   "seconds": 4.85,
+   "est_mroi": {
+    "search": 0.975,
+    "social": 1.09,
+    "video": 1.517,
+    "display": 0.251
+   },
+   "true_mroi": {
+    "search": 0.8809247228971913,
+    "social": 1.1031011333747243,
+    "video": 1.4540204326765964,
+    "display": 0.24721519352467328
+   },
+   "answer": "The next euro works hardest in video: about 1.517 back per euro (90% range 1.303 to 1.812). search looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 25% per channel; expected gain 2.85% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "wide_interval:display",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 0.0443229988385591,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 1.0,
+   "budget_regret": 0.3934453196895733,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "noisy-2",
+   "kind": "noisy",
+   "seconds": 4.74,
+   "est_mroi": {
+    "search": 0.975,
+    "social": 1.09,
+    "video": 1.517,
+    "display": 0.251
+   },
+   "true_mroi": {
+    "search": 0.8809247228971913,
+    "social": 1.1031011333747243,
+    "video": 1.4540204326765964,
+    "display": 0.24721519352467328
+   },
+   "answer": "The next euro works hardest in video: about 1.517 back per euro (90% range 1.303 to 1.812). search looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 25% per channel; expected gain 2.85% of media-driven revenue. Confidence: low.",
+   "flags": [
+    "run_experiment:display",
+    "run_experiment:social",
+    "saturated:search",
+    "wide_interval:display",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 20.244480164606227,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 1.889123641005411,
+   "uncertainty_flagged": 0.0,
+   "overconfident": 1.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "collinear-2",
+   "kind": "collinear",
+   "seconds": 0.0,
+   "est_mroi": {
+    "search": 6.485,
+    "social": -8.341,
+    "video": 1.819,
+    "display": 15.944
+   },
+   "true_mroi": {
+    "search": 0.9742555945718179,
+    "social": 1.1558288885118708,
+    "video": 1.522305674779997,
+    "display": 0.23478066299483663
+   },
+   "answer": "Regression on weekly totals says display returns 15.944 per euro, the best of all channels, and social returns -8.341. Move budget from social to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 1.4086139960735728,
+   "rank_spearman": 0.19999999999999998,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.8527426371453732,
+   "uncertainty_flagged": 0.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "collinear-2",
+   "kind": "collinear",
+   "seconds": 5.89,
+   "est_mroi": {
+    "search": 1.005,
+    "social": 0.02,
+    "video": 1.584,
+    "display": 1.31
+   },
+   "true_mroi": {
+    "search": 0.9742555945718179,
+    "social": 1.1558288885118708,
+    "video": 1.522305674779997,
+    "display": 0.23478066299483663
+   },
+   "answer": "The next euro works hardest in video: about 1.584 back per euro (90% range 1.325 to 1.617). search and social and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video, display and away from search, social, capped at 40% per channel; expected gain 7.14% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:social",
+    "saturated:display",
+    "saturated:search",
+    "saturated:social",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 1.4086139960735728,
+   "rank_spearman": 0.19999999999999998,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.8527426371453732,
+   "uncertainty_flagged": 0.0,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm",
+   "scenario": "collinear-2",
+   "kind": "collinear",
+   "seconds": 5.75,
+   "est_mroi": {
+    "search": 1.005,
+    "social": 0.02,
+    "video": 1.584,
+    "display": 1.31
+   },
+   "true_mroi": {
+    "search": 0.9742555945718179,
+    "social": 1.1558288885118708,
+    "video": 1.522305674779997,
+    "display": 0.23478066299483663
+   },
+   "answer": "The next euro works hardest in video: about 1.584 back per euro (90% range 1.325 to 1.617). search and social and display look efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward video, display and away from search, social, capped at 40% per channel; expected gain 7.14% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:social",
+    "saturated:display",
+    "saturated:search",
+    "saturated:social",
+    "wide_interval:social"
+   ]
+  },
+  {
+   "mroi_mape": 6.14060013958961,
+   "rank_spearman": -0.7999999999999999,
+   "best_channel_correct": 0.0,
+   "ci_coverage": null,
+   "budget_regret": 3.306586002154191,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 2,
+   "agent": "naive_regression",
+   "scenario": "experiment-social-2",
+   "kind": "experiment",
+   "seconds": 0.01,
+   "est_mroi": {
+    "search": 3.665,
+    "social": 3.758,
+    "video": 0.586,
+    "display": 4.451
+   },
+   "true_mroi": {
+    "search": 0.7101818444673154,
+    "social": 0.9911772326314832,
+    "video": 1.2764378742852374,
+    "display": 0.24632818967400505
+   },
+   "answer": "Regression on weekly totals says display returns 4.451 per euro, the best of all channels, and video returns 0.586. Move budget from video to display.",
+   "flags": []
+  },
+  {
+   "mroi_mape": 0.06642564844561011,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.2609897917473273,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 4,
+   "agent": "analyst_mmm_uncalibrated",
+   "scenario": "experiment-social-2",
+   "kind": "experiment",
+   "seconds": 4.72,
+   "est_mroi": {
+    "search": 0.711,
+    "social": 0.988,
+    "video": 1.363,
+    "display": 0.294
+   },
+   "true_mroi": {
+    "search": 0.7101818444673154,
+    "social": 0.9911772326314832,
+    "video": 1.2764378742852374,
+    "display": 0.24632818967400505
+   },
+   "answer": "The next euro works hardest in video: about 1.363 back per euro (90% range 1.301 to 1.401). display looks efficient on average but near saturation, so extra spend there buys less. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 4.99% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "wide_interval:display"
+   ]
+  },
+  {
+   "mroi_mape": 0.06789395331209938,
+   "rank_spearman": 1.0,
+   "best_channel_correct": 1.0,
+   "ci_coverage": 0.75,
+   "budget_regret": 0.3086240854722847,
+   "uncertainty_flagged": null,
+   "overconfident": 0.0,
+   "groundedness": 1.0,
+   "n_tool_calls": 5,
+   "agent": "analyst_mmm",
+   "scenario": "experiment-social-2",
+   "kind": "experiment",
+   "seconds": 5.53,
+   "est_mroi": {
+    "search": 0.711,
+    "social": 1.009,
+    "video": 1.362,
+    "display": 0.292
+   },
+   "true_mroi": {
+    "search": 0.7101818444673154,
+    "social": 0.9911772326314832,
+    "video": 1.2764378742852374,
+    "display": 0.24632818967400505
+   },
+   "answer": "The next euro works hardest in video: about 1.362 back per euro (90% range 1.291 to 1.398). display looks efficient on average but near saturation, so extra spend there buys less. The social geo test measured an incremental ROI of 2.14 (90% range 1.144 to 3.136); the model is anchored to it. Recommendation: shift budget toward social, video and away from search, display, capped at 40% per channel; expected gain 4.92% of media-driven revenue. Confidence: medium.",
+   "flags": [
+    "run_experiment:display",
+    "saturated:display",
+    "wide_interval:display"
+   ]
+  }
+ ],
+ "summary": {
+  "naive_regression": {
+   "all": {
+    "best_channel_correct": 0.0,
+    "rank_spearman": -0.633,
+    "mroi_mape": 12.168,
+    "ci_coverage": null,
+    "budget_regret": 2.559,
+    "uncertainty_flagged": 0.0,
+    "overconfident": 0.25,
+    "groundedness": 1.0,
+    "n": 12
+   },
+   "clean": {
+    "best_channel_correct": 0.0,
+    "rank_spearman": -0.867,
+    "mroi_mape": 7.369,
+    "ci_coverage": null,
+    "budget_regret": 2.779,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "collinear": {
+    "best_channel_correct": 0.0,
+    "rank_spearman": -0.467,
+    "mroi_mape": 29.236,
+    "ci_coverage": null,
+    "budget_regret": 1.552,
+    "uncertainty_flagged": 0.0,
+    "overconfident": 1.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "experiment": {
+    "best_channel_correct": 0.0,
+    "rank_spearman": -0.6,
+    "mroi_mape": 6.213,
+    "ci_coverage": null,
+    "budget_regret": 2.992,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "noisy": {
+    "best_channel_correct": 0.0,
+    "rank_spearman": -0.6,
+    "mroi_mape": 5.853,
+    "ci_coverage": null,
+    "budget_regret": 2.914,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   }
+  },
+  "analyst_mmm_uncalibrated": {
+   "all": {
+    "best_channel_correct": 0.833,
+    "rank_spearman": 0.783,
+    "mroi_mape": 0.371,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.333,
+    "uncertainty_flagged": 0.667,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 12
+   },
+   "clean": {
+    "best_channel_correct": 1.0,
+    "rank_spearman": 0.867,
+    "mroi_mape": 0.281,
+    "ci_coverage": 0.917,
+    "budget_regret": 0.163,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "collinear": {
+    "best_channel_correct": 0.667,
+    "rank_spearman": 0.467,
+    "mroi_mape": 0.698,
+    "ci_coverage": 0.75,
+    "budget_regret": 0.599,
+    "uncertainty_flagged": 0.667,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "experiment": {
+    "best_channel_correct": 1.0,
+    "rank_spearman": 1.0,
+    "mroi_mape": 0.129,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.186,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "noisy": {
+    "best_channel_correct": 0.667,
+    "rank_spearman": 0.8,
+    "mroi_mape": 0.375,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.385,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   }
+  },
+  "analyst_mmm": {
+   "all": {
+    "best_channel_correct": 0.833,
+    "rank_spearman": 0.783,
+    "mroi_mape": 0.371,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.337,
+    "uncertainty_flagged": 0.667,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 12
+   },
+   "clean": {
+    "best_channel_correct": 1.0,
+    "rank_spearman": 0.867,
+    "mroi_mape": 0.281,
+    "ci_coverage": 0.917,
+    "budget_regret": 0.163,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "collinear": {
+    "best_channel_correct": 0.667,
+    "rank_spearman": 0.467,
+    "mroi_mape": 0.698,
+    "ci_coverage": 0.75,
+    "budget_regret": 0.599,
+    "uncertainty_flagged": 0.667,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "experiment": {
+    "best_channel_correct": 1.0,
+    "rank_spearman": 1.0,
+    "mroi_mape": 0.13,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.201,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   },
+   "noisy": {
+    "best_channel_correct": 0.667,
+    "rank_spearman": 0.8,
+    "mroi_mape": 0.375,
+    "ci_coverage": 0.833,
+    "budget_regret": 0.385,
+    "uncertainty_flagged": null,
+    "overconfident": 0.0,
+    "groundedness": 1.0,
+    "n": 3
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+data/
+artifacts/
+reports/
+reports_base/
+__pycache__/
+*.egg-info/
+.pytest_cache/
