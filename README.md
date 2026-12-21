@@ -2,12 +2,6 @@
 
 # AI Engineering — Portfolio
 
-**Vimal Ramakrishnan** · AI product & data professional, ~10 years
-data science · AI product · enterprise consulting · based in Munich, open to roles across Europe
-
-</div>
-
----
 
 Five self-contained projects. Client code from my consulting work is under NDA, so these are **clean-room builds on synthetic data** — they show the methods, engineering, and evaluation discipline I bring to real work, end to end.
 
