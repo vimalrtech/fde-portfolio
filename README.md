@@ -2,6 +2,7 @@
 
 # AI Engineering — Portfolio
 
+<div align="left">
 
 Five self-contained projects. Client code from my consulting work is under NDA, so these are **clean-room builds on synthetic data** — they show the methods, engineering, and evaluation discipline I bring to real work, end to end.
 
